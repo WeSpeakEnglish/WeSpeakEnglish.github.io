@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wespeakenglish.github.io/sitemap.xml
